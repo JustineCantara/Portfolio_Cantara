@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Your Portfolio</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@100;200;300;400;500;600;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Navigation -->
+  <nav id="navbar">
+    <div class="container">
+      <div class="logo">
+        <div class="logo-circle">JC</div>
+      </div>
+      <div class="nav-links" id="navLinks">
+        <a href="#about">ABOUT</a>
+        <a href="#skills">SKILLS</a>
+        <a href="#portfolio">PORTFOLIO</a>
+        <a href="#contact">CONTACT</a>
+      </div>
+      <div class="menu-toggle" id="menuToggle">
+        <div class="bar"></div>
+        <div class="bar"></div>
+        <div class="bar"></div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#about" class="mobile-link">ABOUT</a>
+    <a href="#portfolio" class="mobile-link">PORTFOLIO</a>
+    <a href="#contact" class="mobile-link">CONTACT</a>
+  </div>
+
+  <!-- Hero Section -->
+  <section class="hero" id="hero">
+    <div class="hero-background"></div>
+    <div class="hero-content">
+      <h1>JUSTINE<span class="accent">/</span>ANDREY CANTARA</h1>
+      <div class="typewriter-container">
+        <span id="typewriter"></span>
+        <span class="cursor"></span>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <polyline points="6 9 12 15 18 9"></polyline>
+      </svg>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="section">
+    <div class="container"> 
+      <h2 class="section-title">ABOUT</h2>
+      <div class="about-content">
+        <div class="about-text">
+          <p>Hi, I'm Justine Andrey Cantara, a  passionate web developer and designer focused on creating clean, responsive websites and applications. With expertise in modern web technologies, I build digital experiences that are both beautiful and functional. I'm also eager to expand my skills into game development and explore the exciting world of interactive digital experiences.</p>
+          <p>When I'm not coding, you can find me exploring new design trends, contributing to open source projects, learning game development, or enjoying a good cup of coffee.</p>
+        </div>
+        <div class="about-image">
+          <div class="profile-image">
+            <img src="profile.png" alt="Profile">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+<!-- Skills Section -->
+<section id="skills" class="section">
+  <div class="container">
+    <h2 class="section-title">SKILLS</h2>
+    <div class="skills-content">
+      <p class="skills-intro">Here are some of the technologies and skills I’ve developed over time as a passionate developer and designer.</p>
+
+      <div class="skills-grid">
+        <div class="skill-item">
+          <img src="html.png" alt="HTML">
+          <h3>HTML / CSS / JavaScript</h3>
+          <p>Building responsive, accessible, and visually appealing web interfaces.</p>
+        </div>
+        <div class="skill-item">
+          <img src="react.png" alt="React">
+          <h3>React & Next.js</h3>
+          <p>Developing modern frontends with reusable components and dynamic routing.</p>
+        </div>
+        <div class="skill-item">
+          <img src="java.png" alt="Java">
+          <h3>Java Programming</h3>
+          <p>Strong foundation in object-oriented programming and backend logic.</p>
+        </div>
+        <div class="skill-item">
+          <img src="game.png" alt="Unity">
+          <h3>Game Development</h3>
+          <p>Exploring Unity and other engines to create interactive digital experiences.</p>
+        </div>
+        <div class="skill-item">
+          <img src="github.png" alt="GitHub">
+          <h3>Git & GitHub</h3>
+          <p>Version control, collaboration, and project deployment workflows.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+  <!-- Portfolio Section -->
+  <section id="portfolio" class="section">
+    <div class="container">
+      <h2 class="section-title">PORTFOLIO</h2>
+      <div class="portfolio-grid">
+        <!-- Project 1 -->
+        <div class="portfolio-item">
+          <img src="picture1.jpg" alt="Project 1">
+          <div class="portfolio-overlay">
+            <div class="portfolio-info">
+              <h3>CatchUp</h3>
+              <p>Web Development / Design</p>
+              <button class="btn-outline">View Project</button>
+            </div>
+          </div>
+        </div>
+        <!-- Project 2 -->
+        <div class="portfolio-item">
+          <img src="picture2.jpg" alt="Project 2">
+          <div class="portfolio-overlay">
+            <div class="portfolio-info">
+              <h3>CounterPlay</h3>
+              <p>Web Development / Design</p>
+              <button class="btn-outline">View Project</button>
+            </div>
+          </div>
+        </div>
+        <!-- Project 3 -->
+        <div class="portfolio-item">
+          <img src="picture3.jpg" alt="Project 5">
+          <div class="portfolio-overlay">
+            <div class="portfolio-info">
+              <h3>CatchUp3</h3>
+              <p>Web Development / Design</p>
+              <button class="btn-outline">View Project</button>
+            </div>
+          </div>
+        </div>
+        <!-- Project 4 -->
+        <div class="portfolio-item">
+          <img src="picture4.jpg" alt="Project 6">
+          <div class="portfolio-overlay">
+            <div class="portfolio-info">
+              <h3>CounterPlay</h3>
+              <p>Web Development / Design</p>
+              <button class="btn-outline">View Project</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="section">
+    <div class="container">
+      <h2 class="section-title">CONTACT</h2>
+      <form id="contactForm" class="contact-form">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" required>
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required>
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="6" required></textarea>
+        </div>
+        <button type="submit" class="btn-primary">SEND MESSAGE</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-logo">
+          <div class="logo-circle">JC</div>
+          <span>J<span class="accent">/</span>C</span>
+        </div>
+        <div class="social-links">
+          <!-- GitHub -->
+          <a href="https://github.com/JustineCantara" class="social-link" target="_blank" rel="noopener noreferrer">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"></path>
+            </svg>
+          </a>
+          <!-- Facebook -->
+          <a href="https://facebook.com/Keziruu" class="social-link" target="_blank" rel="noopener noreferrer">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z"></path>
+            </svg>
+          </a>
+          <!-- Instagram -->
+          <a href="https://Instagram.com/tatinn04" class="social-link" target="_blank" rel="noopener noreferrer">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M7.75 2C4.67893 2 2 4.67893 2 7.75V16.25C2 19.3211 4.67893 22 7.75 22H16.25C19.3211 22 22 19.3211 22 16.25V7.75C22 4.67893 19.3211 2 16.25 2H7.75ZM12 7C14.7614 7 17 9.23858 17 12C17 14.7614 14.7614 17 12 17C9.23858 17 7 14.7614 7 12C7 9.23858 9.23858 7 12 7ZM18 6C17.4477 6 17 6.44772 17 7C17 7.55228 17.4477 8 18 8C18.5523 8 19 7.55228 19 7C19 6.44772 18.5523 6 18 6Z"></path>
+            </svg>
+          </a>
+        </div>
+      </div>
+      <div class="copyright">
+        © <span id="currentYear"></span> JC. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
